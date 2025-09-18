@@ -3,12 +3,13 @@
   
   <h1 align="center">
   <span style="color:#FF5733">Hi 👋, I'm Ganesh R. Gaikwad</span>
+    
 </h1>
 
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=000000&width=600&lines=Data+Scientist+%7C+Data+Analyst+%7C+AI/ML+Engineer" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=0123000&width=600&lines=Data+Scientist+%7C+Data+Analyst+%7C+AI/ML+Engineer" alt="Typing SVG"/>
 </p>
 
 ---
